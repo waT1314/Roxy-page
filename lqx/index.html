@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>洛琪希·米格路迪亚 | 水王级魔法师 · 星夜魔法书</title>
+    <meta name="description" content="洛琪希·米格路迪亚 - 无职转生水王级魔法师，蓝发贤者的星夜纪行。">
+    <meta property="og:title" content="洛琪希·米格路迪亚 | 水王级魔法师">
+    <meta property="og:description" content="蓝发贤者的星夜纪行 · 无职转生角色纪念页">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="css/style.css" type="text/css" />
+    
+</head>
+<body>
+    <div class="bg-stars"></div>
+    <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+    <div class="lightbox-overlay" id="lightboxOverlay" aria-hidden="true" role="dialog" aria-label="图片预览">
+        <button class="lightbox-close" id="lightboxClose" title="关闭" aria-label="关闭图片预览">✕</button>
+        <img src="" alt="" id="lightboxImg" loading="lazy">
+    </div>
+    <div class="fun-detail-overlay" id="funDetailOverlay" aria-hidden="true" role="dialog" aria-label="趣闻详情">
+        <div class="fun-detail-card">
+            <div class="fun-detail-icon" id="funDetailIcon"></div>
+            <div class="fun-detail-title" id="funDetailTitle"></div>
+            <div class="fun-detail-desc" id="funDetailDesc"></div>
+            <button class="fun-detail-close" id="funDetailClose">关闭</button>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar" role="navigation" aria-label="主导航">
+        <div class="navbar-inner">
+            <a href="#" class="nav-logo" aria-label="洛琪希首页">💧 洛琪希</a>
+            <div style="display:flex;align-items:center;">
+                <button class="nav-toggle" id="navToggle" aria-label="菜单" aria-expanded="false">☰</button>
+                <ul class="nav-links" id="navLinks" role="menubar">
+                    <li><a href="#home" class="active" role="menuitem">星夜</a></li>
+                    <li><a href="#profile-new" role="menuitem">旅者</a></li>
+                    <li><a href="#timeline-vertical-section" role="menuitem">星轨</a></li>
+                    <li><a href="#magic-orbit-section" role="menuitem">水魔法</a></li>
+                    <li><a href="#relations" role="menuitem">羁绊网</a></li>
+                    <li><a href="#fun-facts" role="menuitem">趣闻</a></li>
+                </ul>
+                <button class="theme-switch" id="themeSwitch" aria-label="切换主题" title="切换魔法色调">🎨</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">✦ 水王级魔法师 ✦</div>
+            <h1 class="hero-title">洛琪希·米格路迪亚</h1>
+            <p class="hero-subtitle">ロキシー・ミグルディア · 指引星辰的蓝发贤者</p>
+            <p class="hero-desc">米格路德族天才魔法使，曾为鲁迪乌斯的启蒙老师，后成为其妻子。以水王级魔法闻名，性格自卑而坚强，是星夜中最温柔的旅人。</p>
+            <div class="btn-group">
+                <a href="#profile-new" class="btn btn-primary">✨ 聆听水语</a>
+                <a href="#timeline-vertical-section" class="btn btn-outline">🌊 星轨纪行</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="profile-new reveal" id="profile-new">
+        <div class="profile-portrait">
+            <div class="portrait-frame" data-lightbox-src="img/20.webp" title="点击放大" role="button" aria-label="放大洛琪希立绘">
+                <img src="img/20.webp" alt="洛琪希半身立绘" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #1a3a5c, #0a1a30)';this.parentElement.style.minHeight='300px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.innerHTML+='<span style=color:#4cc9f0;font-size:3rem>💧</span>';">
+            </div>
+        </div>
+        <div class="profile-glass">
+            <div class="profile-name">洛琪希·米格路迪亚</div>
+            <div class="profile-race">✨ 米格路德族 · 水王级魔术师</div>
+            <div class="attribute-item"><div class="attr-label"><span>💧 水属性魔法</span><span>王级 · 98%</span></div><div class="attr-bar"><div class="attr-fill" style="width:0%" data-width="98%"></div></div></div>
+            <div class="attribute-item"><div class="attr-label"><span>🔥 火属性魔法</span><span>圣级 · 90%</span></div><div class="attr-bar"><div class="attr-fill" style="width:0%" data-width="90%"></div></div></div>
+            <div class="attribute-item"><div class="attr-label"><span>🌿 风·土魔法</span><span>上级 · 78%</span></div><div class="attr-bar"><div class="attr-fill" style="width:0%" data-width="78%"></div></div></div>
+            <div class="attribute-item"><div class="attr-label"><span>💚 治愈·解毒</span><span>中级/初级 · 65%</span></div><div class="attr-bar"><div class="attr-fill" style="width:0%" data-width="65%"></div></div></div>
+            <div class="attribute-item"><div class="attr-label"><span>🌀 魔力总量</span><span>优秀(希露菲1/5) · 52%</span></div><div class="attr-bar"><div class="attr-fill" style="width:0%" data-width="52%"></div></div></div>
+            <div class="quote-whisper">❝ 魔法是理解世界、连接他人的桥梁。无论多远，天空相连。❞</div>
+        </div>
+    </div>
+
+    <section class="section reveal" id="timeline-vertical-section">
+        <h2 class="section-title">✦ 星轨 · 旅途纪年 ✦</h2>
+        <div class="timeline-vertical">
+            <div class="timeline-item left"><div class="timeline-dot"></div><div class="timeline-thumb-wrap" data-lightbox-src="img/24.webp"><img src="img/24.webp" alt="早年" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 56 56%22><rect fill=%22%231a3050%22 width=%2256%22 height=%2256%22/><text x=%2228%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%234cc9f0%22 font-size=%2216%22>🌙</text></svg>';"></div><div class="timeline-body"><div class="timeline-year">早年·米格路德村落</div><div class="timeline-node-title">蓝发的异端</div><div class="timeline-desc">因缺失念话能力被孤立，在布拉迪坎德引导下接触魔法，14岁毅然离家追寻自由。</div></div></div>
+            <div class="timeline-item right"><div class="timeline-dot"></div><div class="timeline-thumb-wrap" data-lightbox-src="img/7.jpg"><img src="img/7.jpg" alt="冒险" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 56 56%22><rect fill=%22%231a3050%22 width=%2256%22 height=%2256%22/><text x=%2228%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%234cc9f0%22 font-size=%2216%22>⚔️</text></svg>';"></div><div class="timeline-body"><div class="timeline-year">冒险者时代</div><div class="timeline-node-title">水王冒险者崛起</div><div class="timeline-desc">从C级升至A级，经历队友牺牲、初恋无果，仍坚持磨炼水魔法，逐渐扬名大陆。</div></div></div>
+            <div class="timeline-item left"><div class="timeline-dot"></div><div class="timeline-thumb-wrap" data-lightbox-src="img/10.jpg"><img src="img/10.jpg" alt="大学" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 56 56%22><rect fill=%22%231a3050%22 width=%2256%22 height=%2256%22/><text x=%2228%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%234cc9f0%22 font-size=%2216%22>📚</text></svg>';"></div><div class="timeline-body"><div class="timeline-year">魔法大学时期</div><div class="timeline-node-title">求知与成长</div><div class="timeline-desc">在拉诺亚魔法大学学习七年，习得水圣级「豪雷积雨云」，毕业后成为鲁迪的家庭教师。</div></div></div>
+            <div class="timeline-item right"><div class="timeline-dot"></div><div class="timeline-thumb-wrap" data-lightbox-src="img/14.jpg"><img src="img/14.jpg" alt="教学" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 56 56%22><rect fill=%22%231a3050%22 width=%2256%22 height=%2256%22/><text x=%2228%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%234cc9f0%22 font-size=%2216%22>✨</text></svg>';"></div><div class="timeline-body"><div class="timeline-year">甲龙历398年</div><div class="timeline-node-title">成为鲁迪的老师</div><div class="timeline-desc">教导幼年鲁迪乌斯魔法两年，助其克服恐惧，临别赠予米格路德族护身符。</div></div></div>
+            <div class="timeline-item left"><div class="timeline-dot"></div><div class="timeline-thumb-wrap" data-lightbox-src="img/39.webp"><img src="img/39.webp" alt="迷宫" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 56 56%22><rect fill=%22%231a3050%22 width=%2256%22 height=%2256%22/><text x=%2228%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%234cc9f0%22 font-size=%2216%22>💙</text></svg>';"></div><div class="timeline-body"><div class="timeline-year">迷宫救援与羁绊</div><div class="timeline-node-title">爱上鲁迪·结为夫妻</div><div class="timeline-desc">在转移事件后寻找鲁迪，迷宫中被救后爱上他，保罗牺牲后以身心慰藉鲁迪，成为第二位妻子。</div></div></div>
+            <div class="timeline-item right"><div class="timeline-dot"></div><div class="timeline-thumb-wrap" data-lightbox-src="img/38.webp"><img src="img/38.webp" alt="传承" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 56 56%22><rect fill=%22%231a3050%22 width=%2256%22 height=%2256%22/><text x=%2228%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%234cc9f0%22 font-size=%2216%22>👑</text></svg>';"></div><div class="timeline-body"><div class="timeline-year">传承与守护</div><div class="timeline-node-title">救世主之母·魔法校长</div><div class="timeline-desc">生下菈菈与莉莉，打破人神阴谋，最终成为拉诺亚魔法大学校长，守护家族至最后一刻。</div></div></div>
+        </div>
+    </section>
+
+    <section class="section reveal" id="magic-orbit-section">
+        <h2 class="section-title">💧 水魔法 · 星轨回廊</h2>
+        <div class="magic-orbit" id="magicOrbit">
+            <div class="magic-orbit-stage" id="magicOrbitStage">
+                <div class="orbit-ring-visual r1"></div>
+                <div class="orbit-ring-visual r2"></div>
+                <div class="center-staff" data-lightbox-src="img/3.png" title="点击放大魔法核心" role="button" aria-label="放大魔法核心">
+                    <img src="img/3.png" alt="魔法中心" class="staff-img" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='radial-gradient(ellipse at 35% 30%, #4cc9f0, #1a5e78)';this.parentElement.innerHTML+='<span style=font-size:2.5rem>💧</span>';">
+                </div>
+                <div class="skill-popup" id="skillPopup" aria-hidden="true">
+                    <button class="skill-popup-close" id="skillPopupClose" title="关闭">✕</button>
+                    <div class="skill-popup-header" id="skillPopupHeader"></div>
+                    <div class="skill-popup-level" id="skillPopupLevel"></div>
+                    <div class="skill-popup-desc" id="skillPopupDesc"></div>
+                </div>
+            </div>
+            <div class="magic-quote">"不论多远，天空相连。"</div>
+        </div>
+    </section>
+
+    <!-- ==================== 魔法技能表 ==================== -->
+    <section class="section reveal" id="magic-skills">
+        <div class="skills-orbit-wrapper" id="skillsOrbitWrapper">
+            <h2 class="section-title" id="skillsSectionTitle">📜 魔法技能表</h2>
+            <div class="skills-grid" id="skillsGrid">
+                <div class="skill-card" data-skill-id="thunder">
+                    <div><span style="font-weight:700;">⚡ 水王级·雷光</span><span style="float:right;color:var(--accent);">王级</span></div>
+                    <div class="progress-container"><div class="progress-fill" style="width:98%;"></div></div>
+                    <div>洛琪希的奥义，一击消耗全部魔力，威力绝大。</div>
+                </div>
+                <div class="skill-card" data-skill-id="cloud">
+                    <div><span style="font-weight:700;">🌊 豪雷积雨云</span><span style="float:right;color:var(--accent);">圣级</span></div>
+                    <div class="progress-container"><div class="progress-fill" style="width:92%;"></div></div>
+                    <div>水圣级魔术，制造巨大雷云，曾传授给鲁迪。</div>
+                </div>
+                <div class="skill-card" data-skill-id="fire">
+                    <div><span style="font-weight:700;">🔥 火圣级攻击</span><span style="float:right;color:var(--accent);">圣级</span></div>
+                    <div class="progress-container"><div class="progress-fill" style="width:90%;"></div></div>
+                    <div>仅次于水魔法的第二属性，可释放强力火焰魔术。</div>
+                </div>
+                <div class="skill-card" data-skill-id="wind">
+                    <div><span style="font-weight:700;">🌿 风·土上级</span><span style="float:right;color:var(--accent);">上级</span></div>
+                    <div class="progress-container"><div class="progress-fill" style="width:78%;"></div></div>
+                    <div>辅助与攻击兼备，实用性强。</div>
+                </div>
+                <div class="skill-card" data-skill-id="heal">
+                    <div><span style="font-weight:700;">💚 治愈·解毒</span><span style="float:right;color:var(--accent);">中级/初级</span></div>
+                    <div class="progress-container"><div class="progress-fill" style="width:65%;"></div></div>
+                    <div>可治疗外伤并初级解毒，曾试图拯救盗贼生命。</div>
+                </div>
+                <div class="skill-card" data-skill-id="chantless">
+                    <div><span style="font-weight:700;">🌀 无咏唱·缩短咏唱</span><span style="float:right;color:var(--accent);">奥义</span></div>
+                    <div class="progress-container"><div class="progress-fill" style="width:96%;"></div></div>
+                    <div>不断练习缩短咏唱，实战中可快速释放魔法。</div>
+                </div>
+            </div>
+            <div class="orbit-center-hint" id="orbitCenterHint">✨ 点击卡片查看详情 · 再次点击返回 ✨</div>
+        </div>
+        <div class="skill-detail-popup" id="skillDetailPopup">
+            <button class="close-btn" id="closeSkillDetailBtn">✕</button>
+            <div class="skill-detail-name" id="skillDetailName"></div>
+            <div class="skill-detail-level" id="skillDetailLevel"></div>
+            <div class="skill-detail-desc" id="skillDetailDesc"></div>
+            <button class="back-to-grid-btn" id="backToGridBtn">返回技能表</button>
+        </div>
+    </section>
+	
+    <section class="section reveal" id="relations">
+        <h2 class="section-title">✨ 羁绊网络 ✨</h2>
+        <div class="relation-preview-card" id="relationPreviewCard" title="点击展开完整羁绊网络" role="button" aria-label="点击展开羁绊网络" tabindex="0">
+            <div class="relation-preview-inner">
+                <div class="preview-center-dot"></div>
+                <div class="preview-orbit-ring r1"></div>
+                <div class="preview-orbit-ring r2"></div>
+                <div class="preview-orbit-ring r3"></div>
+                <div class="preview-label">💧 洛琪希 · 羁绊</div>
+                <div class="preview-hint">✨ 点击展开完整羁绊</div>
+            </div>
+        </div>
+        <div class="relation-legend">
+            <span><span class="legend-dot love"></span>爱情/灵魂伴侣</span>
+            <span><span class="legend-dot family"></span>家族羁绊</span>
+            <span><span class="legend-dot friend"></span>友谊/战友</span>
+            <span><span class="legend-dot mentor"></span>师徒/教导</span>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="relationModalOverlay" aria-hidden="true" role="dialog" aria-label="羁绊网络全图">
+        <div class="modal-container">
+            <div class="modal-header">
+                <span class="modal-title">✨ 羁绊网络 · 星夜全图</span>
+                <button class="modal-close" id="modalCloseBtn" title="关闭" aria-label="关闭羁绊网络">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-relation-wrap" id="modalRelationWrap">
+                    <canvas id="modalRelationCanvas" aria-hidden="true"></canvas>
+                    <div class="modal-nodes-layer" id="modalNodesLayer"></div>
+                    <div class="modal-tooltip" id="modalTooltip" aria-hidden="true"><div class="tt-name"></div><div class="tt-rel"></div></div>
+                    <div class="modal-zoom-hint">🖱 滚轮缩放 · 拖拽节点 · 点击头像放大</div>
+                </div>
+            </div>
+            <div class="modal-legend">
+                <span><span class="legend-dot love"></span>爱情/灵魂伴侣</span>
+                <span><span class="legend-dot family"></span>家族羁绊</span>
+                <span><span class="legend-dot friend"></span>友谊/战友</span>
+                <span><span class="legend-dot mentor"></span>师徒/教导</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="section reveal" id="fun-facts">
+        <h2 class="section-title">✨ 趣味小设定 ✨</h2>
+        <ul class="fun-list" id="funList">
+            <li class="fun-list-item" data-fun-id="0"><span class="fun-list-bullet"></span>史诗级路痴 — 方向感为零，迷途反而造就无数奇遇<span class="fun-list-arrow">▶</span></li>
+            <li class="fun-list-item" data-fun-id="1"><span class="fun-list-bullet"></span>初恋无疾而终 — 曾暗恋队友，却因对方已有恋人而默默放弃<span class="fun-list-arrow">▶</span></li>
+            <li class="fun-list-item" data-fun-id="2"><span class="fun-list-bullet"></span>一杯倒 — 酒后变得异常坦率，撒娇反差萌<span class="fun-list-arrow">▶</span></li>
+            <li class="fun-list-item" data-fun-id="3"><span class="fun-list-bullet"></span>"泥沼"命名者 — 鲁迪的称号出自她天真的一语<span class="fun-list-arrow">▶</span></li>
+            <li class="fun-list-item" data-fun-id="4"><span class="fun-list-bullet"></span>永远的少女身型 — 外表停留在14岁，常被误认为小孩<span class="fun-list-arrow">▶</span></li>
+            <li class="fun-list-item" data-fun-id="5"><span class="fun-list-bullet"></span>天敌是蛇 — 看见蛇瞬间僵直，魔法都无法释放<span class="fun-list-arrow">▶</span></li>
+        </ul>
+    </section>
+
+    <section class="section reveal" id="quotes">
+        <h2 class="section-title">💬 经典语录</h2>
+        <div class="quotes-grid">
+            <div class="quote-card"><p class="quote-text">"鲁迪，你是我最骄傲的学生。无论发生什么，我都会以你为荣。"</p><p class="quote-context">—— 深情告白</p></div>
+            <div class="quote-card"><p class="quote-text">"魔法是理解世界、连接他人的桥梁。"</p><p class="quote-context">—— 魔法哲学</p></div>
+            <div class="quote-card"><p class="quote-text">"即使被世界误解，坚持自己的道路，终会遇到理解你的人。"</p><p class="quote-context">—— 告别故乡时的信念</p></div>
+            <div class="quote-card"><p class="quote-text">"我并不是什么天才，只是比任何人都更努力地练习魔法罢了。"</p><p class="quote-context">—— 谦逊自省</p></div>
+            <div class="quote-card"><p class="quote-text">"只要活着向前走，就一定会遇到好事。"</p><p class="quote-context">—— 鼓励鲁迪时的话语</p></div>
+            <div class="quote-card"><p class="quote-text">"无论多少次，我都会选择你，鲁迪。"</p><p class="quote-context">—— 永恒誓约</p></div>
+            <div class="quote-card"><p class="quote-text">"我不会放弃，因为我是鲁迪乌斯的老师，是拉诺亚魔法大学的校长。"</p><p class="quote-context">—— 坚定信念</p></div>
+            <div class="quote-card"><p class="quote-text">"即使是无咏唱魔法，也需要无数次练习才能掌握。努力绝不会背叛你。"</p><p class="quote-context">—— 教导后辈</p></div>
+            <div class="quote-card"><p class="quote-text">"孤独的时候，就抬头看看星星吧。无论相隔多远，我们都在同一片天空下。"</p><p class="quote-context">—— 慰藉思念</p></div>
+            <div class="quote-card"><p class="quote-text">"魔法的本质不是破坏，而是守护想要守护的人和事物。"</p><p class="quote-context">—— 魔法理念</p></div>
+            <div class="quote-card"><p class="quote-text">"我因为念话能力不足而被族人疏远，但我从未后悔成为米格路德族的一员。"</p><p class="quote-context">—— 种族认同</p></div>
+            <div class="quote-card"><p class="quote-text">"鲁迪，谢谢你让我明白，我也有被爱的资格。"</p><p class="quote-context">—— 幸福感悟</p></div>
+        </div>
+    </section>
+
+    <footer class="footer" role="contentinfo">
+        <div class="footer-icon">💧</div>
+        <p>献给 <strong>洛琪希·米格路迪亚</strong> —— 水王级魔法师 · 星夜旅人</p>
+        <div class="social-links"><a href="#">魔法书阁</a> | <a href="#">星轨手札</a> | <a href="#">水之祭坛</a></div>
+        <p>《无职转生 ~到了异世界就拿出真本事~》 纪念页 · 深蓝礼赞</p>
+    </footer>
+
+    <div class="audio-magic-btn" id="magicAudioBtn" title="点击聆听魔法之音" role="button" aria-label="播放魔法音效">🔊 开启魔法之音</div>
+    <div class="back-to-top" id="backToTop" title="回到顶部" aria-label="回到顶部" role="button" tabindex="0">↑</div>
+<script src="js/main.js"></script>
+</body>
+</html>
